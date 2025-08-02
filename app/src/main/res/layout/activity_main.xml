@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ceeb19"
+    tools:context=".MainActivity">
+
+    <!-- Saldo y usuario -->
+        <!-- Lado Pumas -->
+    <LinearLayout
+        android:id="@+id/pumasLayout"
+        android:layout_width="498dp"
+        android:layout_height="match_parent"
+        android:background="#ffbd00"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/chivasLayout"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:layout_constraintWidth_percent="0.5">
+
+        <ImageView
+            android:layout_width="300dp"
+            android:layout_height="300dp"
+            android:contentDescription="Pumas"
+            android:src="@drawable/pumas_logo" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvVictoriasP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:text="Victorias: 0" />
+
+            <TextView
+                android:id="@+id/tvEmpatesP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:text="Empates: 0" />
+
+            <TextView
+                android:id="@+id/tvDerrotasP"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Derrotas: 0" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnApuestaPumas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/rounded_green_button"
+                android:padding="10dp"
+                android:stateListAnimator="@null"
+                android:text="+ $200 MXN"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnAgregar"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:background="@drawable/rounded_green_button"
+                android:text="+"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+        <!-- Lado Chivas -->
+    <Button
+        android:id="@+id/btnPartidos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#FF9800"
+        android:text="Partidos"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/chivasLayout"
+        android:layout_width="494dp"
+        android:layout_height="match_parent"
+        android:background="#ffe800"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/pumasLayout"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.5"
+        android:layout_marginStart="470dp">
+
+        <ImageView
+            android:layout_width="200dp"
+            android:layout_height="300dp"
+            android:contentDescription="Chivas"
+            android:src="@drawable/chivas_logo" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvVictoriasC"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:text="Victorias: 0" />
+
+            <TextView
+                android:id="@+id/tvEmpatesC"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="16dp"
+                android:text="Empates: 0" />
+
+            <TextView
+                android:id="@+id/tvDerrotasC"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Derrotas: 0" />
+        </LinearLayout>
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnApuestaChivas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/rounded_red_button"
+                android:padding="10dp"
+                android:stateListAnimator="@null"
+                android:text="- $200 MXN"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnQuitar"
+                android:layout_width="40dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:background="@drawable/rounded_red_button"
+                android:text="-"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Contenedor horizontal para moneda, saldo, nombre y usuario -->
+
+    <LinearLayout
+        android:id="@+id/headerLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginStart="650dp"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Imagen de Moneda -->
+        <ImageView
+            android:id="@+id/imageMoneda"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginEnd="8dp"
+            android:contentDescription="Moneda"
+            app:srcCompat="@drawable/moneda" />
+
+        <!-- Texto de Saldo -->
+        <TextView
+            android:id="@+id/tvSaldo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Saldo: $0.00 MXN"
+            android:textColor="#000"
+            android:textSize="18sp"
+            android:layout_marginEnd="20dp" />
+
+        <!-- Texto de nombre (Viviana) -->
+        <TextView
+            android:id="@+id/tvUsuarioNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Viviana"
+            android:textColor="#000"
+            android:textSize="18sp"
+            android:layout_marginEnd="8dp" />
+
+        <!-- Imagen de usuario -->
+        <ImageView
+            android:id="@+id/imageUsuario"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:contentDescription="Usuario"
+            app:srcCompat="@drawable/user" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/standard_bottom_sheet"
+        style="?attr/bottomSheetStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:background="@android:color/white">
+
+            <!-- Botón de agarre: siempre visible -->
+            <Button
+                android:id="@+id/bottomsheet_button"
+                android:layout_width="100dp"
+                android:layout_height="4dp"
+                android:layout_gravity="center_horizontal"
+                android:background="@drawable/rounded_line"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp"
+                android:text="" />
+
+            <!-- Scroll SOLO para videos -->
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:fillViewport="true"
+                android:scrollbars="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginBottom="8dp">
+
+                        <VideoView
+                            android:id="@+id/videoViewMain"
+                            android:layout_width="match_parent"
+                            android:layout_height="550dp"
+                            android:layout_gravity="center" />
+                    </FrameLayout>
+
+                    <!-- Carrusel de miniaturas -->
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerVideos"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp"
+                        android:clipToPadding="false"
+                        android:nestedScrollingEnabled="false"
+                        android:orientation="horizontal" />
+
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+
+        </LinearLayout>
+    </FrameLayout>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
